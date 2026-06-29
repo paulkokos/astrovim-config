@@ -1,0 +1,12 @@
+# Neovim state / cache (never commit these)
+config/nvim/lazy-lock.json
+config/nvim/.repro/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor swap files
+*.swp
+*.swo
+*~
